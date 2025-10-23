@@ -1,0 +1,36 @@
+# Build trees
+/build/
+/build-*/
+ /cmake-build-*/
+/out/
+
+# CMake/Ninja artifacts
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+*.ninja
+*.ninja_deps
+*.ninja_log
+
+# Compile DBs (reproducible, regenerated)
+compile_commands.json
+compile_flags.txt
+
+# IDE
+.idea/
+.vscode/
+
+# Binaries / objects
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.lib
+*.pdb
+
+# Misc
+*.swp
+.DS_Store

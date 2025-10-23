@@ -1,0 +1,5 @@
+# .clang-tidy
+Checks: '-*'
+WarningsAsErrors: ''
+HeaderFilterRegex: ''
+FormatStyle: file

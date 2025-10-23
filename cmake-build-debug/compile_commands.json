@@ -1,0 +1,128 @@
+[
+{
+  "directory": "/home/jnebel/cpp-workspace/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/home/jnebel/cpp-workspace/libeventloop/include -g -std=gnu++2a -fdiagnostics-color=always -Wall -Wextra -g -o libeventloop/CMakeFiles/eventloop_core.dir/src/core/event_loop.cpp.o -c /home/jnebel/cpp-workspace/libeventloop/src/core/event_loop.cpp",
+  "file": "/home/jnebel/cpp-workspace/libeventloop/src/core/event_loop.cpp",
+  "output": "libeventloop/CMakeFiles/eventloop_core.dir/src/core/event_loop.cpp.o"
+},
+{
+  "directory": "/home/jnebel/cpp-workspace/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/home/jnebel/cpp-workspace/libeventloop/include -g -std=gnu++2a -fdiagnostics-color=always -Wall -Wextra -g -o libeventloop/CMakeFiles/eventloop_core.dir/src/core/composite_event_source.cpp.o -c /home/jnebel/cpp-workspace/libeventloop/src/core/composite_event_source.cpp",
+  "file": "/home/jnebel/cpp-workspace/libeventloop/src/core/composite_event_source.cpp",
+  "output": "libeventloop/CMakeFiles/eventloop_core.dir/src/core/composite_event_source.cpp.o"
+},
+{
+  "directory": "/home/jnebel/cpp-workspace/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/home/jnebel/cpp-workspace/libeventloop/include -g -std=gnu++2a -fdiagnostics-color=always -Wall -Wextra -g -o libeventloop/CMakeFiles/eventloop_core.dir/src/timers/simple_timer.cpp.o -c /home/jnebel/cpp-workspace/libeventloop/src/timers/simple_timer.cpp",
+  "file": "/home/jnebel/cpp-workspace/libeventloop/src/timers/simple_timer.cpp",
+  "output": "libeventloop/CMakeFiles/eventloop_core.dir/src/timers/simple_timer.cpp.o"
+},
+{
+  "directory": "/home/jnebel/cpp-workspace/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/home/jnebel/cpp-workspace/libeventloop/include -g -std=gnu++2a -fdiagnostics-color=always -Wall -Wextra -g -o libeventloop/CMakeFiles/eventloop_core.dir/src/io/signal_handler.cpp.o -c /home/jnebel/cpp-workspace/libeventloop/src/io/signal_handler.cpp",
+  "file": "/home/jnebel/cpp-workspace/libeventloop/src/io/signal_handler.cpp",
+  "output": "libeventloop/CMakeFiles/eventloop_core.dir/src/io/signal_handler.cpp.o"
+},
+{
+  "directory": "/home/jnebel/cpp-workspace/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/home/jnebel/cpp-workspace/libeventloop/include -g -std=gnu++2a -fdiagnostics-color=always -Wall -Wextra -g -o libeventloop/CMakeFiles/eventloop_core.dir/src/messaging/simple_publisher.cpp.o -c /home/jnebel/cpp-workspace/libeventloop/src/messaging/simple_publisher.cpp",
+  "file": "/home/jnebel/cpp-workspace/libeventloop/src/messaging/simple_publisher.cpp",
+  "output": "libeventloop/CMakeFiles/eventloop_core.dir/src/messaging/simple_publisher.cpp.o"
+},
+{
+  "directory": "/home/jnebel/cpp-workspace/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/home/jnebel/cpp-workspace/libeventloop/include -g -std=gnu++2a -fdiagnostics-color=always -Wall -Wextra -g -o libeventloop/CMakeFiles/eventloop_core.dir/src/messaging/simple_subscriber.cpp.o -c /home/jnebel/cpp-workspace/libeventloop/src/messaging/simple_subscriber.cpp",
+  "file": "/home/jnebel/cpp-workspace/libeventloop/src/messaging/simple_subscriber.cpp",
+  "output": "libeventloop/CMakeFiles/eventloop_core.dir/src/messaging/simple_subscriber.cpp.o"
+},
+{
+  "directory": "/home/jnebel/cpp-workspace/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/home/jnebel/cpp-workspace/libeventloop/include -g -std=gnu++2a -fdiagnostics-color=always -Wall -Wextra -g -o libeventloop/CMakeFiles/eventloop_core.dir/src/messaging/endpoint.cpp.o -c /home/jnebel/cpp-workspace/libeventloop/src/messaging/endpoint.cpp",
+  "file": "/home/jnebel/cpp-workspace/libeventloop/src/messaging/endpoint.cpp",
+  "output": "libeventloop/CMakeFiles/eventloop_core.dir/src/messaging/endpoint.cpp.o"
+},
+{
+  "directory": "/home/jnebel/cpp-workspace/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/home/jnebel/cpp-workspace/libeventloop/include -g -std=gnu++2a -fdiagnostics-color=always -Wall -Wextra -g -o libeventloop/CMakeFiles/multiple_timers.dir/examples/01_basic_timer/multiple_timers.cpp.o -c /home/jnebel/cpp-workspace/libeventloop/examples/01_basic_timer/multiple_timers.cpp",
+  "file": "/home/jnebel/cpp-workspace/libeventloop/examples/01_basic_timer/multiple_timers.cpp",
+  "output": "libeventloop/CMakeFiles/multiple_timers.dir/examples/01_basic_timer/multiple_timers.cpp.o"
+},
+{
+  "directory": "/home/jnebel/cpp-workspace/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/home/jnebel/cpp-workspace/libeventloop/include -g -std=gnu++2a -fdiagnostics-color=always -Wall -Wextra -g -o libeventloop/CMakeFiles/oneshot_timer.dir/examples/01_basic_timer/oneshot_timer.cpp.o -c /home/jnebel/cpp-workspace/libeventloop/examples/01_basic_timer/oneshot_timer.cpp",
+  "file": "/home/jnebel/cpp-workspace/libeventloop/examples/01_basic_timer/oneshot_timer.cpp",
+  "output": "libeventloop/CMakeFiles/oneshot_timer.dir/examples/01_basic_timer/oneshot_timer.cpp.o"
+},
+{
+  "directory": "/home/jnebel/cpp-workspace/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/home/jnebel/cpp-workspace/libeventloop/include -g -std=gnu++2a -fdiagnostics-color=always -Wall -Wextra -g -o libeventloop/CMakeFiles/clock_types.dir/examples/01_basic_timer/clock_types.cpp.o -c /home/jnebel/cpp-workspace/libeventloop/examples/01_basic_timer/clock_types.cpp",
+  "file": "/home/jnebel/cpp-workspace/libeventloop/examples/01_basic_timer/clock_types.cpp",
+  "output": "libeventloop/CMakeFiles/clock_types.dir/examples/01_basic_timer/clock_types.cpp.o"
+},
+{
+  "directory": "/home/jnebel/cpp-workspace/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/home/jnebel/cpp-workspace/libeventloop/include -g -std=gnu++2a -fdiagnostics-color=always -Wall -Wextra -g -o libeventloop/CMakeFiles/signal_example.dir/examples/02_signal_handling/signal_example.cpp.o -c /home/jnebel/cpp-workspace/libeventloop/examples/02_signal_handling/signal_example.cpp",
+  "file": "/home/jnebel/cpp-workspace/libeventloop/examples/02_signal_handling/signal_example.cpp",
+  "output": "libeventloop/CMakeFiles/signal_example.dir/examples/02_signal_handling/signal_example.cpp.o"
+},
+{
+  "directory": "/home/jnebel/cpp-workspace/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/home/jnebel/cpp-workspace/libeventloop/include -g -std=gnu++2a -fdiagnostics-color=always -Wall -Wextra -g -o libeventloop/CMakeFiles/composite_example.dir/examples/03_composite_sources/composite_example.cpp.o -c /home/jnebel/cpp-workspace/libeventloop/examples/03_composite_sources/composite_example.cpp",
+  "file": "/home/jnebel/cpp-workspace/libeventloop/examples/03_composite_sources/composite_example.cpp",
+  "output": "libeventloop/CMakeFiles/composite_example.dir/examples/03_composite_sources/composite_example.cpp.o"
+},
+{
+  "directory": "/home/jnebel/cpp-workspace/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/home/jnebel/cpp-workspace/libeventloop/include -g -std=gnu++2a -fdiagnostics-color=always -Wall -Wextra -g -o libeventloop/CMakeFiles/pubsub_example.dir/examples/04_zmq_messaging/pubsub_example.cpp.o -c /home/jnebel/cpp-workspace/libeventloop/examples/04_zmq_messaging/pubsub_example.cpp",
+  "file": "/home/jnebel/cpp-workspace/libeventloop/examples/04_zmq_messaging/pubsub_example.cpp",
+  "output": "libeventloop/CMakeFiles/pubsub_example.dir/examples/04_zmq_messaging/pubsub_example.cpp.o"
+},
+{
+  "directory": "/home/jnebel/cpp-workspace/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/home/jnebel/cpp-workspace/libeventloop/include -g -std=gnu++2a -fdiagnostics-color=always -Wall -Wextra -g -o libeventloop/CMakeFiles/endpoint_example.dir/examples/04_zmq_messaging/endpoint_example.cpp.o -c /home/jnebel/cpp-workspace/libeventloop/examples/04_zmq_messaging/endpoint_example.cpp",
+  "file": "/home/jnebel/cpp-workspace/libeventloop/examples/04_zmq_messaging/endpoint_example.cpp",
+  "output": "libeventloop/CMakeFiles/endpoint_example.dir/examples/04_zmq_messaging/endpoint_example.cpp.o"
+},
+{
+  "directory": "/home/jnebel/cpp-workspace/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/home/jnebel/cpp-workspace/libeventloop/include -g -std=gnu++2a -fdiagnostics-color=always -Wall -Wextra -g -o libeventloop/CMakeFiles/chat_server.dir/examples/05_chat_application/chat_server.cpp.o -c /home/jnebel/cpp-workspace/libeventloop/examples/05_chat_application/chat_server.cpp",
+  "file": "/home/jnebel/cpp-workspace/libeventloop/examples/05_chat_application/chat_server.cpp",
+  "output": "libeventloop/CMakeFiles/chat_server.dir/examples/05_chat_application/chat_server.cpp.o"
+},
+{
+  "directory": "/home/jnebel/cpp-workspace/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/home/jnebel/cpp-workspace/libeventloop/include -g -std=gnu++2a -fdiagnostics-color=always -Wall -Wextra -g -o libeventloop/CMakeFiles/chat_client.dir/examples/05_chat_application/chat_client.cpp.o -c /home/jnebel/cpp-workspace/libeventloop/examples/05_chat_application/chat_client.cpp",
+  "file": "/home/jnebel/cpp-workspace/libeventloop/examples/05_chat_application/chat_client.cpp",
+  "output": "libeventloop/CMakeFiles/chat_client.dir/examples/05_chat_application/chat_client.cpp.o"
+},
+{
+  "directory": "/home/jnebel/cpp-workspace/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/home/jnebel/cpp-workspace/libservice/include -I/home/jnebel/cpp-workspace/include -g -std=gnu++2a -fPIC -fdiagnostics-color=always -o libservice/CMakeFiles/libservice.dir/src/state/setup.cpp.o -c /home/jnebel/cpp-workspace/libservice/src/state/setup.cpp",
+  "file": "/home/jnebel/cpp-workspace/libservice/src/state/setup.cpp",
+  "output": "libservice/CMakeFiles/libservice.dir/src/state/setup.cpp.o"
+},
+{
+  "directory": "/home/jnebel/cpp-workspace/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/home/jnebel/cpp-workspace/libservice/include -I/home/jnebel/cpp-workspace/include -g -std=gnu++2a -fPIC -fdiagnostics-color=always -o libservice/CMakeFiles/libservice.dir/src/state/running.cpp.o -c /home/jnebel/cpp-workspace/libservice/src/state/running.cpp",
+  "file": "/home/jnebel/cpp-workspace/libservice/src/state/running.cpp",
+  "output": "libservice/CMakeFiles/libservice.dir/src/state/running.cpp.o"
+},
+{
+  "directory": "/home/jnebel/cpp-workspace/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/home/jnebel/cpp-workspace/libservice/include -I/home/jnebel/cpp-workspace/include -g -std=gnu++2a -fPIC -fdiagnostics-color=always -o libservice/CMakeFiles/libservice.dir/src/state/teardown.cpp.o -c /home/jnebel/cpp-workspace/libservice/src/state/teardown.cpp",
+  "file": "/home/jnebel/cpp-workspace/libservice/src/state/teardown.cpp",
+  "output": "libservice/CMakeFiles/libservice.dir/src/state/teardown.cpp.o"
+},
+{
+  "directory": "/home/jnebel/cpp-workspace/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/home/jnebel/cpp-workspace/examples/hello_service/../../libservice/include -I/home/jnebel/cpp-workspace/libservice/include -I/home/jnebel/cpp-workspace/include -g -std=gnu++2a -fdiagnostics-color=always -o examples/hello_service/CMakeFiles/hello_service.dir/main.cpp.o -c /home/jnebel/cpp-workspace/examples/hello_service/main.cpp",
+  "file": "/home/jnebel/cpp-workspace/examples/hello_service/main.cpp",
+  "output": "examples/hello_service/CMakeFiles/hello_service.dir/main.cpp.o"
+},
+{
+  "directory": "/home/jnebel/cpp-workspace/cmake-build-debug",
+  "command": "/usr/bin/c++ -I/home/jnebel/cpp-workspace/include -I/home/jnebel/cpp-workspace/libeventloop/include -I/home/jnebel/cpp-workspace/libservice/include -g -std=gnu++2a -fdiagnostics-color=always -o examples/timer_service/CMakeFiles/timer_service.dir/main.cpp.o -c /home/jnebel/cpp-workspace/examples/timer_service/main.cpp",
+  "file": "/home/jnebel/cpp-workspace/examples/timer_service/main.cpp",
+  "output": "examples/timer_service/CMakeFiles/timer_service.dir/main.cpp.o"
+}
+]
